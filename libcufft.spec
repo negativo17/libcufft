@@ -6,7 +6,7 @@
 
 Name:           libcufft
 Epoch:          2
-Version:        12.4.0.34
+Version:        12.5.0.14
 Release:        1%{?dist}
 Summary:        NVIDIA CUDA Fast Fourier Transform library (cuFFT) libraries
 License:        CUDA Toolkit
@@ -98,6 +98,9 @@ sed -i \
 %{_libdir}/libcufftw_static.a
 
 %changelog
+* Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 2:12.5.0.14-1
+- Update to 12.5.0.14.
+
 * Tue Sep 29 2026 Simone Caronni <negativo17@gmail.com> - 2:12.4.0.34-1
 - Update to 12.4.0.34.
 
